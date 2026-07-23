@@ -3,299 +3,177 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Midhin Madhu | midh.in</title>
-
 <style>
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
+*{margin:0;padding:0;box-sizing:border-box}
 body{
-
-    font-family:Segoe UI,Arial,sans-serif;
-    background:#f4f6f9;
-    color:#222;
-
-    height:100vh;
-
-    display:flex;
-    justify-content:center;
-    align-items:center;
-
+font-family:Segoe UI,Arial,sans-serif;
+background:#f4f6f9;
+color:#222;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
 }
-
-.container{
-
-    width:min(1400px,94%);
-}
-
-header{
-
-    text-align:center;
-    margin-bottom:30px;
-}
-
-header h1{
-
-    font-size:2.7rem;
-    font-weight:600;
-    margin-bottom:8px;
-
-}
-
-header p{
-
-    color:#666;
-    font-size:1.05rem;
-
-}
-
+.container{width:min(1450px,95%)}
+header{text-align:center;margin-bottom:28px}
+header h1{font-size:3rem;font-weight:600;margin-bottom:8px}
+header p{color:#666;font-size:1.1rem}
 .columns{
-
-    display:grid;
-    grid-template-columns:1fr 1.35fr 1fr;
-    gap:24px;
-
+display:grid;
+grid-template-columns:28% 44% 28%;
+gap:24px;
+align-items:start;
 }
-
 .panel{
-
-    background:white;
-    border-radius:14px;
-    padding:28px;
-    box-shadow:0 5px 18px rgba(0,0,0,.08);
-
+background:#fff;
+border-radius:14px;
+padding:28px;
+box-shadow:0 6px 18px rgba(0,0,0,.08);
 }
-
-.panel h2{
-
-    font-size:1.2rem;
-    color:#1d4e89;
-
-    border-bottom:2px solid #e8e8e8;
-
-    padding-bottom:8px;
-    margin-bottom:12px;
-
+h2{
+font-size:1.45rem;
+color:#184f95;
+border-bottom:2px solid #e5e5e5;
+padding-bottom:8px;
+margin-bottom:16px;
 }
-
-.panel h2:not(:first-child){
-
-    margin-top:28px;
-
+h2:not(:first-child){margin-top:30px}
+p{line-height:1.7;color:#444}
+ul{list-style:none}
+li{margin:10px 0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{
+background:#f1f3f6;
+padding:9px 15px;
+border-radius:999px;
+font-size:.95rem;
 }
-
-.panel p{
-
-    line-height:1.7;
-    color:#444;
-
+.project{
+background:#f8f9fb;
+border:1px solid #e5e5e5;
+padding:12px 15px;
+border-radius:10px;
+margin-bottom:10px;
 }
-
-.panel ul{
-
-    padding-left:18px;
-
-}
-
-.panel li{
-
-    margin:8px 0;
-
-}
-
-a{
-
-    color:#1d4e89;
-    text-decoration:none;
-
-}
-
-a:hover{
-
-    text-decoration:underline;
-
-}
-
-footer{
-
-    text-align:center;
-    margin-top:25px;
-    color:#888;
-    font-size:.9rem;
-
-}
-
+a{text-decoration:none;color:#184f95}
+footer{text-align:center;color:#777;margin-top:20px}
 @media(max-width:1000px){
-
-body{
-
-    height:auto;
-    padding:30px 0;
-
+.columns{grid-template-columns:1fr}
 }
-
-.columns{
-
-    grid-template-columns:1fr;
-
-}
-
-}
-
 </style>
-
 </head>
-
 <body>
-
 <div class="container">
 
 <header>
-
 <h1>Midhin Madhu</h1>
-
-<p>
-Software Engineer • Cloud • Linux • Automation
-</p>
-
+<p>Principal Software Engineer • Cloud • Linux • Automation</p>
 </header>
 
 <div class="columns">
 
-<!-- LEFT -->
+<div class="panel">
+    <h2>🔗 Connect</h2>
+    
+    <ul>
+        <li>
+            📧 <a href="mailto:your.email@example.com">
+                Email
+            </a>
+        </li>
+    
+        <li>
+            💼 <a href="https://www.linkedin.com/in/midhinmg/"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                LinkedIn
+            </a>
+        </li>
+    
+        <li>
+            🐙 <a href="https://github.com/midhin"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                GitHub
+            </a>
+        </li>
+    </ul>
 
-<section class="panel">
+<h2>💡 Areas of Interest</h2>
+<div class="chips">
+<span class="chip">Cloud Engineering</span>
+<span class="chip">Site Reliability Engineering</span>
+<span class="chip">Kubernetes</span>
+<span class="chip">Openstack</span>
+<span class="chip">OpenShift</span>
+<span class="chip">Linux</span>
+<span class="chip">Platform Engineering</span>
+<span class="chip">DevOps</span>
+<span class="chip">Python</span>
+<span class="chip">AI</span>
+<span class="chip">Open Source</span>
+</div>
 
-<h2>Connect</h2>
+<h2>🚀 Projects</h2>
+<div class="project">⚙️ Automation Toolkit</div>
+<div class="project">📦 Open Source Projects</div>
+</div>
 
-<ul>
-<li><a href="mailto:your@email.com">Email</a></li>
-<li><a href="https://github.com/midhin">GitHub</a></li>
-<li><a href="#">LinkedIn</a></li>
-</ul>
-
-<h2>Areas of Interest</h2>
-
-<ul>
-<li>Cloud Infrastructure</li>
-<li>Linux & Open Source</li>
-<li>Automation</li>
-<li>Artificial Intelligence</li>
-<li>System Design</li>
-<li>Personal Finance</li>
-</ul>
-
-<h2>Projects</h2>
-
-<ul>
-<li>midh.in</li>
-<li>Cloud Lab</li>
-<li>Automation Toolkit</li>
-<li>Personal Knowledge Base</li>
-</ul>
-
-</section>
-
-<!-- CENTRE -->
-
-<section class="panel">
-
-<h2>About Me</h2>
-
+<div class="panel">
+<h2>👋 About Me</h2>
 <p>
-
-I'm an IT professional passionate about designing reliable systems,
-automation and cloud technologies. I enjoy building practical
-solutions, continuously learning new technologies, and sharing ideas
-through personal projects.
-
+I'm a Principal Software Engineer with over 12 years of experience building, operating and troubleshooting enterprise cloud infrastructure.
+My work focuses on Site Reliability Engineering, Kubernetes, Openstack, OpenShift, Virtual Machines, Linux, Infrastructure Automation and Cloud Platforms,
+primarily supporting enterprise-scale Telco Cloud environments. I enjoy solving complex production problems, improving platform reliability,
+automating repetitive operations and building tools that simplify infrastructure management at scale.
 </p>
 
-<h2>Experience</h2>
-
+<h2>💼 Experience</h2>
 <ul>
-
-<li>Infrastructure & Cloud Engineering</li>
-
-<li>Linux Administration</li>
-
-<li>Automation & Scripting</li>
-
-<li>Enterprise IT Operations</li>
-
+<li>💼 12+ years in Infrastructure, Cloud Engineering and Site Reliability Engineering</li>
+<li>🏢 Principal Software Engineer at Red Hat</li>
+<li>☁️ Enterprise Kubernetes &amp; Cloud Platform Engineer</li>
+<li>🔧 Extensive experience with Linux, Openstack, Kubernetes and Cloud Infrastructure troubleshooting </li>
+<li>🌍 Passionate about Open Source and Cloud Native technologies</li>
 </ul>
 
-<h2>Current Focus</h2>
-
-<ul>
-
-<li>Building midh.in</li>
-
-<li>AWS & Cloud Architecture</li>
-
-<li>AI-assisted Development</li>
-
-<li>DevOps & Infrastructure as Code</li>
-
-<li>Open Source Contributions</li>
-
-</ul>
-
-</section>
-
-<!-- RIGHT -->
-
-<section class="panel">
-
-<h2>Professional Certifications</h2>
-
-<ul>
-
-<li>AWS (Planned)</li>
-
-<li>Microsoft Azure (Planned)</li>
-
-<li>Kubernetes (Planned)</li>
-
-<li>Linux Certifications</li>
-
-</ul>
-
-<h2>Hobbies</h2>
-
-<ul>
-
-<li>Travel</li>
-
-<li>Football</li>
-
-<li>Photography</li>
-
-<li>Fitness</li>
-
-<li>Reading</li>
-
-<li>Technology</li>
-
-</ul>
-
-</section>
+<h2>🎯 Current Focus</h2>
+<div class="chips">
+<span class="chip">AI-assisted Infrastructure</span>
+<span class="chip">Cloud Native</span>
+<span class="chip">Automation tools for troubleshooting</span>
+<span class="chip">Cloud Infrastructure</span>
+</div>
 
 </div>
 
-<footer>
+<div class="panel">
+<h2>🏅 Professional Certifications</h2>
+<div class="chips">
+<span class="chip">🏅 Certified Kubernetes Administrator (CKA)</span>
+<span class="chip">🔐 Certified Kubernetes Security Specialist (CKS)</span>
+<span class="chip">🎩 Red Hat Certified System Administrator (RHCSA)</span>
+<span class="chip">☸️ Red Hat Certified Specialist in OpenShift Administration</span>
+</div>
 
-© 2026 Midhin Madhu · Built with HTML & CSS
+<h2>🎨 Hobbies</h2>
+<div class="chips">
+<span class="chip">Travel</span>
+<span class="chip">Football</span>
+<span class="chip">Movies and Documentaries</span>
+<span class="chip">Technology</span>
 
-</footer>
 
 </div>
 
+</div>
+
+</div>
+
+<footer>© 2026 Midhin Madhu · midh.in</footer>
+
+</div>
 </body>
-
 </html>
